@@ -216,3 +216,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Speech Decryption SOC Project - Ignore Large Data & Checkpoint Files
+FINAL PROJECT/data/
+FINAL PROJECT/checkpoints/
+FINAL PROJECT/samples/
+FINAL PROJECT/*.npy
