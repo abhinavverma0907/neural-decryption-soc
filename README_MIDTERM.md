@@ -207,4 +207,4 @@ Next: Transformers, Attention, Production deployment
 ## Submitted By
 Abhinav Verma
 
-**Repo:** https://github.com/abhinavverma0907/SOC-2026-Encryption-and-Decryption
+**Repo:** https://github.com/abhinavverma0907/neural-decryption-soc
